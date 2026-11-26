@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .crv {
+        background-color: firebrick;
+        width: 500px;
+        height: 350px;
+        position: relative;
+      }
+      .krug {
+        background-color: white;
+        height: 170px;
+        width: 170px;
+        position: absolute;
+        top: 90px;
+        left: 70px;
+        border-radius: 50%;
+      }
+      .krug2 {
+        background-color: firebrick;
+        height: 140px;
+        width: 140px;
+        position: absolute;
+        top: 105px;
+        left: 105px;
+        border-radius: 50%;
+      }
+      .zvijezda {
+        width: 90px;
+        height: 90px;
+        background-color: white;
+        clip-path: polygon(
+          50% 0%,
+          61% 35%,
+          98% 35%,
+          68% 57%,
+          79% 91%,
+          50% 70%,
+          21% 91%,
+          32% 57%,
+          2% 35%,
+          39% 35%
+        );
+        transform: rotate(-20deg);
+        position: absolute;
+        top: 130px;
+        left: 220px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="crv">
+      <div class="krug"></div>
+      <div class="krug2"></div>
+      <div class="zvijezda"></div>
+    </div>
+  </body>
+</html>
